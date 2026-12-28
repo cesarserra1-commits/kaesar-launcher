@@ -1,6 +1,6 @@
 # Kaesar Launcher
 
-Launcher Android elegante, fluido e personalizável, em **pt-BR**.
+Launcher Android elegante, fluido e personalizável e **internacional** — assume o idioma do sistema.
 Superfícies dual tone Material Exp, animação gelatinosa e configurações
 reais, sem enfeite morto.
 
@@ -8,8 +8,8 @@ reais, sem enfeite morto.
 
 ## Versão 1.0
 
-Build `1600020151` · APK `kaesar-launcher-1600020151.apk`
-MD5: `a7aea83bc409d40e56b8b78917b64edf`
+Build `1600020153` · APK `kaesar-launcher-1600020153.apk`
+MD5: `e055f47ee86cedc5042698d7d3aa3427`
 
 ## Recursos
 
@@ -35,7 +35,13 @@ MD5: `a7aea83bc409d40e56b8b78917b64edf`
   distribuído pelas categorias, nenhuma opção morta ou duplicada
 - **Pop-up** — ações em cima, no máximo 4 atalhos embaixo
 - **Backup** com nome Kaesar Launcher
-- **pt-BR completo**, sem resquício visível de outro launcher
+- **Internacional** — idioma do sistema nas configurações
+  (pt-BR, inglês, espanhol, alemão, francês e italiano completos;
+  demais idiomas principais nos recursos, com fallback)
+- **Feed local ou escolhido** — notícias do local pelo sistema ou
+  país escolhido nas configurações do feed (ex.: morar em Portugal,
+  notícias do Brasil)
+- Sem resquício visível de outro launcher
 
 ## Instalação
 

@@ -19,3 +19,14 @@ tudo que aparece faz efeito real e imediato.
 
 Cores seguem sempre o sistema: claro e escuro, dinâmicas pelo papel
 de parede, sem cor fixa.
+
+## Idioma e feed (1.0 internacional)
+
+- O Kaesar assume o idioma do sistema nas configurações
+  (pt-BR, inglês, espanhol, alemão, francês e italiano completos;
+  demais idiomas principais nos recursos, com fallback).
+- **Notícias de onde** (configurações do feed): padrão local pelo
+  sistema, ou país escolhido independentemente da localização —
+  ex.: morar em Portugal e ler notícias do Brasil. A escolha fica
+  guardada e atualiza o feed.
+- Localização atual somente para o clima.

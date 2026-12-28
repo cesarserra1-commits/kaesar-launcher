@@ -1,6 +1,6 @@
 # Instalação
 
-1. Baixe `kaesar-launcher-1600020151.apk` na Release v1.0.
+1. Baixe `kaesar-launcher-1600020153.apk` na Release v1.0.
 2. Confira o MD5: `a7aea83bc409d40e56b8b78917b64edf`.
 3. Instale o APK (o Android pode pedir permissão para instalar apps
    desta fonte — caminho oficial, sem contornar proteções).

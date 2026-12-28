@@ -1,6 +1,6 @@
 # Histórico de versões
 
-## 1.0 — build 1600020151 (2026-12-28)
+## 1.0 — build 1600020153 (2026-12-28)
 
 Primeira versão de lançamento.
 
@@ -17,8 +17,14 @@ Primeira versão de lançamento.
 - Engrenagem flat de cores chapadas; ícone do menu harmônico
 - Configurações reorganizadas sem Experimental, blur em destaque,
   padrões de instalação padronizados, backup Kaesar Launcher
-- pt-BR completo, sem resquício visível de outro launcher
+- Internacional: assume o idioma do sistema nas configurações
+  (pt-BR, en, es, de, fr, it completos; demais idiomas principais)
+- Feed: notícias locais pelo sistema ou país escolhido nas
+  configurações do feed (ex.: Portugal, notícias do Brasil)
+- Retorno transparente contra o flash, claro e escuro
+- Engrenagem do menu parametrizada pela cor do sistema
+- Sem resquício visível de outro launcher
 - Créditos: Cesar e Mimo
 
-APK: `kaesar-launcher-1600020151.apk`
-MD5: `a7aea83bc409d40e56b8b78917b64edf`
+APK: `kaesar-launcher-1600020153.apk`
+MD5: `e055f47ee86cedc5042698d7d3aa3427`
