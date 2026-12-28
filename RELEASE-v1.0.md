@@ -14,10 +14,11 @@ An elegant, fluid and deeply customizable Android launcher — international, fo
 - Local or chosen news country (e.g. live in Portugal, news from Brazil)
 - International: settings follow the system language
 - Transparent return-home transition against the light-mode flash
+- Weather that follows you: opening or refreshing the feed requests a fresh approximate location, so the place name and weather update together (no tracking, no stored coordinates)
 
 ## Download
 
-`kaesar-launcher-1600020153.apk` · MD5 `e055f47ee86cedc5042698d7d3aa3427`
+`kaesar-launcher-1600020154.apk` · MD5 `06737fa2e6b9bc10acb94ba9ec7142d5`
 
 ## Credits
 

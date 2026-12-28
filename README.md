@@ -27,8 +27,8 @@
 
 ## Version 1.0
 
-Build `1600020153` · APK `kaesar-launcher-1600020153.apk`
-MD5: `e055f47ee86cedc5042698d7d3aa3427`
+Build `1600020154` · APK `kaesar-launcher-1600020154.apk`
+MD5: `06737fa2e6b9bc10acb94ba9ec7142d5`
 
 ## Features
 
@@ -36,7 +36,7 @@ MD5: `e055f47ee86cedc5042698d7d3aa3427`
 - **Gelatinous animation** — folders, drawer, search, pop-up and feed: elegant, slightly slow, never stuttering
 - **App drawer** — dynamic most-used apps, Google-widget-sized search bar (magnifier only), corner scrollbar, top/bottom fade, real rise-and-fall motion
 - **Universal search** — synonyms and function ("email" suggests Gmail), finds and opens hidden apps while typing, expands above the keyboard
-- **News feed** — solid blue icon, weather with place name, degrees on the left and symbol on the right, complete weather icon collection (day, night, wind, rain, sun, fog, sun with clouds and more), light-blue gradient moon
+- **News feed** — solid blue icon, weather with place name, degrees on the left and symbol on the right, complete weather icon collection (day, night, wind, rain, sun, fog, sun with clouds and more), light-blue gradient moon; opening or refreshing the feed requests a fresh approximate location so place name and weather update together
 - **Local or chosen news** — local news from the system, or pick a country in feed settings (e.g. live in Portugal, read news from Brazil)
 - **Folders & super folder** — dual-tone card, widget-style icon, optional labels, same icon size with and without labels
 - **5×7 grid** — standardized icons across home screen, dock, drawer and folders
