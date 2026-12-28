@@ -1,18 +1,24 @@
 # Kaesar Launcher 1.0
 
-Primeira versão de lançamento.
+An elegant, fluid and deeply customizable Android launcher — international, following your system language.
 
-- Mais leve e fluido, arestas aparadas, redundâncias removidas
-- Dual tone Material Exp claro/escuro
-- Clima completo no feed, lua azulzinho degradê
-- Barra da gaveta tamanho widget Google
-- Pinça abre configurações, pesquisa elegante e fecha ao sair da gaveta
-- Internacional: idioma do sistema (pt-BR, en, es, de, fr, it completos nas configurações; demais idiomas principais nos recursos)
-- Feed: notícias locais pelo sistema ou país escolhido nas configurações do feed (ex.: morar em Portugal, notícias do Brasil)
-- Retorno transparente: sem depth/cor do sistema piscando, claro e escuro
-- Engrenagem do menu parametrizada pela cor do sistema, visível no claro e no escuro
+![Mimo](https://raw.githubusercontent.com/cesarserra1-commits/kaesar-launcher/main/assets/mimo.webp)
 
-APK: kaesar-launcher-1600020153.apk
-MD5: e055f47ee86cedc5042698d7d3aa3427
+## Highlights
 
-Créditos: Cesar e Mimo.
+- Material Exp dual tone, light and dark, dynamic system colors
+- Gelatinous animation across folders, drawer, search, pop-up and feed
+- App drawer with dynamic most-used apps and Google-widget-sized search bar
+- Universal search that also finds hidden apps
+- News feed with complete weather icon collection and light-blue gradient moon
+- Local or chosen news country (e.g. live in Portugal, news from Brazil)
+- International: settings follow the system language
+- Transparent return-home transition against the light-mode flash
+
+## Download
+
+`kaesar-launcher-1600020153.apk` · MD5 `e055f47ee86cedc5042698d7d3aa3427`
+
+## Credits
+
+**Made by Cesar, with Mimo** 👽

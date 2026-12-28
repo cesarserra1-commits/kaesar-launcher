@@ -1,83 +1,84 @@
+<div align="center">
+
 # Kaesar Launcher
 
-Launcher Android elegante, fluido e personalizável e **internacional** — assume o idioma do sistema.
-Superfícies dual tone Material Exp, animação gelatinosa e configurações
-reais, sem enfeite morto.
+**An elegant, fluid and deeply customizable Android launcher — international, following your system language.**
 
-![Mimo](assets/mimo.webp)
+![Version](https://img.shields.io/badge/version-1.0-blue)
+![Android](https://img.shields.io/badge/Android-13%2B-green)
+![License](https://img.shields.io/badge/license-Apache--2.0%20%2F%20GPLv3-orange)
+![Languages](https://img.shields.io/badge/languages-system%20language-purple)
 
-## Versão 1.0
+<img src="assets/mimo.webp" width="180" alt="Mimo">
+
+**Made by Cesar, with Mimo** 👽
+
+[⬇️ Download v1.0](https://github.com/cesarserra1-commits/kaesar-launcher/releases/tag/v1.0)
+
+</div>
+
+## Screenshots
+
+| App drawer | Home menu (dark) | Home menu (light) |
+|---|---|---|
+| ![App drawer](docs/screenshots/app-drawer.png) | ![Home menu dark](docs/screenshots/home-menu-dark.png) | ![Home menu light](docs/screenshots/home-menu-light.png) |
+
+![Weather icon collection](docs/screenshots/weather-icons.png)
+
+## Version 1.0
 
 Build `1600020153` · APK `kaesar-launcher-1600020153.apk`
 MD5: `e055f47ee86cedc5042698d7d3aa3427`
 
-## Recursos
+## Features
 
-- **Dual tone Material Exp** — cores dinâmicas do sistema/papel de parede,
-  claro e escuro, sem cor fixa e sem troca ao abrir/fechar
-- **Animação gelatinosa** — pasta, gaveta, pesquisa, pop-up e feed,
-  elegante e um pouco lenta, sem travar
-- **Gaveta de apps** — apps mais utilizados dinâmicos, barra de pesquisa
-  no tamanho do widget do Google (só lupa), barra lateral no canto,
-  fade em cima e embaixo, sobe e desce de verdade
-- **Pesquisa universal** — sinônimos e função (ex.: "email" sugere Gmail),
-  mostra e abre apps ocultos ao digitar, expande acima do teclado
-- **Feed de notícias** — ícone azul sólido, clima com nome do local,
-  graus à esquerda e símbolo à direita, coleção completa de ícones
-  (dia, noite, vento, chuva, sol, neblina, sol com nuvens e mais),
-  lua azulzinho claro com degradê
-- **Pastas e super pasta** — cartão dual tone, ícone estilo widget,
-  rótulos opcionais, mesmo tamanho de ícone com e sem rótulo
-- **Grade 5x7** — ícones padronizados em tela inicial, dock, gaveta e pasta
-- **Personalização** — nível de blur em destaque, blur e opacidade das
-  pastas, paleta de cores, tudo com efeito real e imediato
-- **Configurações reorganizadas** — sem categoria Experimental, tudo
-  distribuído pelas categorias, nenhuma opção morta ou duplicada
-- **Pop-up** — ações em cima, no máximo 4 atalhos embaixo
-- **Backup** com nome Kaesar Launcher
-- **Internacional** — idioma do sistema nas configurações
-  (pt-BR, inglês, espanhol, alemão, francês e italiano completos;
-  demais idiomas principais nos recursos, com fallback)
-- **Feed local ou escolhido** — notícias do local pelo sistema ou
-  país escolhido nas configurações do feed (ex.: morar em Portugal,
-  notícias do Brasil)
-- Sem resquício visível de outro launcher
+- **Material Exp dual tone** — dynamic system/wallpaper colors, light and dark, no fixed colors, no color swapping when opening or closing
+- **Gelatinous animation** — folders, drawer, search, pop-up and feed: elegant, slightly slow, never stuttering
+- **App drawer** — dynamic most-used apps, Google-widget-sized search bar (magnifier only), corner scrollbar, top/bottom fade, real rise-and-fall motion
+- **Universal search** — synonyms and function ("email" suggests Gmail), finds and opens hidden apps while typing, expands above the keyboard
+- **News feed** — solid blue icon, weather with place name, degrees on the left and symbol on the right, complete weather icon collection (day, night, wind, rain, sun, fog, sun with clouds and more), light-blue gradient moon
+- **Local or chosen news** — local news from the system, or pick a country in feed settings (e.g. live in Portugal, read news from Brazil)
+- **Folders & super folder** — dual-tone card, widget-style icon, optional labels, same icon size with and without labels
+- **5×7 grid** — standardized icons across home screen, dock, drawer and folders
+- **Personalization** — blur level up front, folder blur and opacity, color palette, everything real and immediate
+- **Reorganized settings** — no Experimental category, everything distributed across categories, no dead or duplicate options
+- **Pop-up** — actions on top, at most 4 shortcuts below
+- **Backup** named Kaesar Launcher
+- **International** — system language in settings (Brazilian Portuguese, English, Spanish, German, French and Italian complete; other major languages included with fallback)
+- No visible leftovers from any other launcher
 
-## Instalação
+## Installation
 
-Veja [docs/INSTALACAO.md](docs/INSTALACAO.md).
+See [docs/INSTALL.md](docs/INSTALL.md).
 
-## Gestos
+## Gestures
 
-Veja [docs/GESTOS.md](docs/GESTOS.md). Resumo: deslizar para baixo abre a
-pesquisa, pinça abre as configurações, dois toques bloqueiam a tela.
+See [docs/GESTURES.md](docs/GESTURES.md). In short: swipe down opens search, pinch opens settings, double-tap locks the screen.
 
-## Configurações
+## Settings
 
-Veja [docs/CONFIGURACOES.md](docs/CONFIGURACOES.md).
+See [docs/SETTINGS.md](docs/SETTINGS.md).
 
-## Privacidade
+## Privacy
 
-Veja [PRIVACY.md](PRIVACY.md). Localização **somente para o clima**,
-sem rastrear, guardar ou partilhar.
+See [PRIVACY.md](PRIVACY.md). Location is used **only for weather** — never tracked, stored or shared.
 
-## Créditos
+## Credits
 
-Veja [CREDITS.md](CREDITS.md).
+See [CREDITS.md](CREDITS.md).
 
-**Cesar** — idealizador, direção visual e testes no aparelho.
-**Mimo** — desenvolvimento.
+**Cesar** — creator, visual direction and on-device testing.
+**Mimo** — development.
 
-## Licenças
+## Licenses
 
-Baseado em Lawnchair / Launcher3. Maioria Apache 2.0, partes GPLv3.
-Veja [LICENSE-NOTICE.md](LICENSE-NOTICE.md). Licenças e créditos
-originais mantidos; nenhuma marca ou asset de terceiros é reivindicado.
+Based on Lawnchair / Launcher3. Mostly Apache 2.0, parts GPLv3.
+See [LICENSE-NOTICE.md](LICENSE-NOTICE.md). Original licenses and credits are kept; no third-party brand or asset is claimed.
 
-## Contribuir
+## Contributing
 
-Veja [CONTRIBUTING.md](CONTRIBUTING.md) e [SECURITY.md](SECURITY.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
-## Histórico
+## History
 
-Veja [CHANGELOG.md](CHANGELOG.md).
+See [CHANGELOG.md](CHANGELOG.md).
