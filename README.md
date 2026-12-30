@@ -18,13 +18,15 @@
 </div>
 
 ## Screenshots
+| Home | App drawer | Folder (light) | Folder (dark) |
+|---|---|---|---|
+| <img src="docs/screenshots/Screenshot_20261228-201001_Kaesar_Launcher_7_mso7.png" width="200" alt="Home"> | <img src="docs/screenshots/Screenshot_20261230-064424_Kaesar_Launcher_5_9szy.png" width="200" alt="App drawer"> | <img src="docs/screenshots/Screenshot_20261229-075758_Kaesar_Launcher_6_1fas.png" width="200" alt="Folder light"> | <img src="docs/screenshots/Screenshot_20261227-182006_Kaesar_Launcher_9_iwda.png" width="200" alt="Folder dark"> |
 
-| App drawer | Home menu (dark) | Home menu (light) |
-|---|---|---|
-| ![App drawer](docs/screenshots/app-drawer.png) | ![Home menu dark](docs/screenshots/home-menu-dark.png) | ![Home menu light](docs/screenshots/home-menu-light.png) |
+| Search (light) | Search (dark) | Pop-up | Home menu (light) |
+|---|---|---|---|
+| <img src="docs/screenshots/Screenshot_20261230-064454_Kaesar_Launcher_2_1a5t.png" width="200" alt="Search light"> | <img src="docs/screenshots/Screenshot_20261230-064524_Kaesar_Launcher_1_4xs8.png" width="200" alt="Search dark"> | <img src="docs/screenshots/Screenshot_20261230-064440_Kaesar_Launcher_4_zsfk.png" width="200" alt="Pop-up"> | <img src="docs/screenshots/Screenshot_20261230-064445_Kaesar_Launcher_3_iku8.png" width="200" alt="Home menu light"> |
 
 ![Weather icon collection](docs/screenshots/weather-icons.png)
-
 ## Version 1.0
 
 Build `1600020154` · APK `kaesar-launcher-1600020154.apk`
