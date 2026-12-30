@@ -4,7 +4,7 @@
 
 **An elegant, fluid and deeply customizable Android launcher — international, following your system language.**
 
-![Version](https://img.shields.io/badge/version-1.0-blue)
+![Version](https://img.shields.io/badge/version-1.6-blue)
 ![Android](https://img.shields.io/badge/Android-13%2B-green)
 ![License](https://img.shields.io/badge/license-Apache--2.0%20%2F%20GPLv3-orange)
 ![Languages](https://img.shields.io/badge/languages-system%20language-purple)
@@ -13,7 +13,7 @@
 
 **Made by Cesar, with Mimo** 👽
 
-[⬇️ Download v1.0](https://github.com/cesarserra1-commits/kaesar-launcher/releases/tag/v1.0)
+[⬇️ Download v1.6](https://github.com/cesarserra1-commits/kaesar-launcher/releases/tag/v1.6)
 
 </div>
 
@@ -27,10 +27,10 @@
 | <img src="docs/screenshots/Screenshot_20261230-064454_Kaesar_Launcher_2_1a5t.png" width="200" alt="Search light"> | <img src="docs/screenshots/Screenshot_20261230-064524_Kaesar_Launcher_1_4xs8.png" width="200" alt="Search dark"> | <img src="docs/screenshots/Screenshot_20261230-064440_Kaesar_Launcher_4_zsfk.png" width="200" alt="Pop-up"> | <img src="docs/screenshots/Screenshot_20261230-064445_Kaesar_Launcher_3_iku8.png" width="200" alt="Home menu light"> |
 
 ![Weather icon collection](docs/screenshots/weather-icons.png)
-## Version 1.0
+## Version 1.6
 
-Build `1600020154` · APK `kaesar-launcher-1600020154.apk`
-MD5: `06737fa2e6b9bc10acb94ba9ec7142d5`
+Build `1600020177` · APK `kaesar-launcher-1600020177.apk`
+Latest release with universal search and news feed by country.
 
 ## Features
 
